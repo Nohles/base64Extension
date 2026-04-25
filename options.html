@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Base64 Decoder Options</title>
+    <link rel="stylesheet" href="src/options.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Base64 Decoder Settings</h1>
+      <p class="helper">
+        Right-click selected text and choose "Decode Base64 Selection". These
+        settings define the default behavior for that click.
+      </p>
+
+      <form id="settings-form">
+        <label class="row">
+          <input id="doubleDecode" type="checkbox" />
+          <span>Double decode (decode result a second time)</span>
+        </label>
+
+        <label class="row">
+          <input id="copyToClipboard" type="checkbox" />
+          <span>Copy decoded result to clipboard</span>
+        </label>
+
+        <label class="row">
+          <input id="openInNewTab" type="checkbox" />
+          <span>Open decoded value as URL in a new tab</span>
+        </label>
+
+        <button type="submit">Save Settings</button>
+        <p id="status" class="status" aria-live="polite"></p>
+      </form>
+    </main>
+
+    <script type="module" src="src/options.js"></script>
+  </body>
+  </html>

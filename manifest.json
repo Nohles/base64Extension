@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Base64 Decoder Context Tool",
+  "description": "Decode selected Base64 text from the context menu with configurable output behavior.",
+  "version": "1.0.0",
+  "permissions": [
+    "contextMenus",
+    "storage",
+    "clipboardWrite",
+    "offscreen",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Base64 Decoder Context Tool"
+  }
+}
